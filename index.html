@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wai Phyoe Min · Modern Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3" id="mainNavbar" style="transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+        <div class="container">
+            <!-- Enhanced Logo with animation -->
+            <a class="navbar-brand logo-brand d-flex align-items-center" href="#">
+                <div class="me-2 logo-icon-wrapper">
+                    <img src="images/logo.svg" alt="Logo" class="logo-img rotating-logo" style="width: 32px; height: 32px; transition: transform 0.3s ease;">
+                </div>
+                <div class="logo-text-wrapper">
+                    <span class="logo-text-primary fw-bold">Wai Phyoe</span>
+                    <span class="logo-text-secondary fw-light">Min</span>
+                </div>
+            </a>
+
+            <!-- Modern Toggle Button with Animation -->
+            <button class="navbar-toggler custom-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <div class="animated-hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+
+            <!-- Navbar Collapse with Glassmorphism -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#home">
+                            <span class="nav-link-text">Home</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#work">
+                            <span class="nav-link-text">Work</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#certificates">
+                            <span class="nav-link-text">Certificates</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#skills">
+                            <span class="nav-link-text">Skills</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#languages">
+                            <span class="nav-link-text">Languages</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link nav-link-modern" href="#contact">
+                            <span class="nav-link-text">Contact</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    
+                    <!-- Animated CTA Button -->
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="#contact" class="btn nav-cta-btn">
+                            <span class="btn-text">Let's Talk</span>
+                            <span class="btn-icon"><i class="bi bi-arrow-right"></i></span>
+                            <span class="btn-glow"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient min-vh-100 d-flex align-items-center position-relative" style="padding: 120px 0;">
+        <div class="shape" style="width: 200px; height: 200px; top: 10%; left: -5%; background: rgba(255,215,255,0.1);"></div>
+        <div class="shape" style="width: 400px; height: 400px; bottom: -10%; right: -5%; background: rgba(180,160,255,0.1);"></div>
+
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-white" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="badge bg-white bg-opacity-20 text-black rounded-pill px-4 py-2 mb-4" style="backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.3);">
+                        <i class="bi bi-stars me-2"></i> product designer + developer
+                    </span>
+                    <h1 class="display-3 fw-bold lh-1 mb-4" style="letter-spacing: -0.03em;">
+                        crafting digital<br>experiences with <span class="typewriter-container"><span id="typewriter-word" class="typewriter-highlight"></span><span class="typewriter-cursor">|</span></span>
+                    </h1>
+                    <p class="lead fs-4 fw-light mb-5 opacity-90">
+                        Hi, I'm <strong class="fw-bold">Wai Phyoe Min</strong>, Junior Web Developer — I blend design & code to build products that people love.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 align-items-center">
+                        <a href="#work" class="btn btn-light rounded-pill px-5 py-3 fw-bold shadow-lg" style="color:#4a3f9f;">
+                            <i class="bi bi-arrow-down me-2"></i>see projects
+                        </a>
+                        <div class="d-flex">
+                            <a href="https://github.com/Wai-Phyoe-Min" target="_blank" class="social-icon"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                            <a href="mailto:waiphyoeminmdc2592002@gmail.com" class="social-icon"><i class="bi bi-envelope-fill"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center" data-aos="fade-left" data-aos-delay="200">
+                    <div class="position-relative d-inline-block">
+                        <img src="images/me.jpg" alt="avatar" class="img-fluid rounded-5 float-animation" style="max-width: 340px; border-radius: 40px; border: 4px solid rgba(255,255,255,0.3);">
+                        <span class="position-absolute bottom-0 end-0 bg-success p-3 border border-4 border-white rounded-circle" style="width: 25px; height: 25px;"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="position-relative">
+                        <img src="images/me1.jpg" alt="Wai Phyoe Min" class="img-fluid rounded-4 shadow-lg">
+                        <div class="experience-badge">
+                            <span class="years">2+</span>
+                            <span class="text">Years of<br>Learning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-4 py-2 mb-4">👨‍💻 About Me</span>
+                    <h2 class="display-5 fw-bold mb-4">Passionate Developer with a Eye for Design</h2>
+                    <p class="lead mb-4">I'm a Junior Web Developer based in Myanmar, passionate about building digital experiences that are both beautiful and functional.</p>
+                    <div class="row g-4 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-primary me-3 fs-4"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">Problem Solver</h6>
+                                    <small class="text-secondary">Logical thinking</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-primary me-3 fs-4"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">Quick Learner</h6>
+                                    <small class="text-secondary">Adapt to new tech</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary rounded-pill px-5 py-3">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <h2 class="section-heading display-5 fw-bold">selected work</h2>
+                <p class="text-secondary-emphasis fs-5 col-lg-6 mx-auto">a journey from foundational projects to full-stack solutions</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Hanzen - Japanese Restaurant -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-danger bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-bowl-rice fs-1" style="color:#8b1c1c;"></i>
+                        </div>
+                        <h4 class="fw-bold">花膳 Hanzen</h4>
+                        <p class="text-secondary small">Full-stack Japanese restaurant website with bilingual JP/EN support, custom admin dashboard, reservation system, and session-based cart.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Django</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Bootstrap 5</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">JavaScript</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">SQLite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EMBER & ROOT -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-warning bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-fire fs-1" style="color:#f39c12;"></i>
+                        </div>
+                        <h4 class="fw-bold">Ember & Root</h4>
+                        <p class="text-secondary small">Wood-fired pizza restaurant website featuring custom user auth, interactive Leaflet maps, real-time order tracking, and farm-to-table sourcing.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Django</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Bootstrap 5</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Leaflet</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">SQLite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PrimeDwellic -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-primary bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-houses fs-1" style="color:#667eea;"></i>
+                        </div>
+                        <h4 class="fw-bold">PrimeDwellic</h4>
+                        <p class="text-secondary small">Subscription-based real estate platform featuring property listings and user management.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Laravel</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">MySQL</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">L5DC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FitJourney -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-success bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-phone fs-1" style="color:#2ecc71;"></i>
+                        </div>
+                        <h4 class="fw-bold">FitJourney App</h4>
+                        <p class="text-secondary small">Mobile fitness tracker designed for workout logging and health monitoring.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Kotlin</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Mobile</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FoodFusion -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-info bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-egg-fried fs-1" style="color:#3498db;"></i>
+                        </div>
+                        <h4 class="fw-bold">FoodFusion</h4>
+                        <p class="text-secondary small">A dynamic restaurant website with a full backend menu management system.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">PHP</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">JS</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SiloForward -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-secondary bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-database-fill fs-1" style="color:#6c757d;"></i>
+                        </div>
+                        <h4 class="fw-bold">SiloForward Theater</h4>
+                        <p class="text-secondary small">Relational database design for a theater management system focusing on normalization.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">MySQL</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">L4DC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rising Desks -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="700">
+                    <div class="project-card p-4 h-100 d-flex flex-column">
+                        <div class="bg-dark bg-opacity-10 rounded-4 p-3 mb-4 d-inline-block">
+                            <i class="bi bi-display fs-1" style="color:#495057;"></i>
+                        </div>
+                        <h4 class="fw-bold">Rising Desks</h4>
+                        <p class="text-secondary small">Static website for a furniture company focusing on semantic HTML and responsive CSS.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto pt-4">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">HTML5</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">CSS3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="py-5" style="background-color: #f3f5ff;">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <h2 class="section-heading display-5 fw-bold">certifications</h2>
+                <p class="text-secondary-emphasis fs-5">validated technical expertise & academic milestones</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-card p-4 h-100">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div class="cert-icon-box">
+                                <i class="bi bi-cpu-fill fs-2"></i>
+                            </div>
+                            <span class="badge rounded-pill bg-white text-primary border border-primary border-opacity-25 px-3 py-2">ITPEC</span>
+                        </div>
+                        <h5 class="fw-bold mb-1">FE Certificate</h5>
+                        <p class="text-muted small mb-3">IT Professionals Examination Council</p>
+                        <p class="text-secondary small">Fundamental Information Technology Engineer examination covering algorithms and networking.</p>
+                        <button class="btn btn-sm btn-outline-primary rounded-pill mt-auto" data-bs-toggle="modal" data-bs-target="#modalFE">View Details</button>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-card p-4 h-100">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div class="cert-icon-box">
+                                <i class="bi bi-mortarboard-fill fs-2"></i>
+                            </div>
+                            <span class="badge rounded-pill bg-white text-success border border-success border-opacity-25 px-3 py-2">Advanced</span>
+                        </div>
+                        <h5 class="fw-bold mb-1">L5DC NCC Diploma</h5>
+                        <p class="text-muted small mb-3">NCC Education UK</p>
+                        <p class="text-secondary small">Level 5 Diploma in Computing focusing on software engineering and systems analysis.</p>
+                        <button class="btn btn-sm btn-outline-primary rounded-pill mt-auto" data-bs-toggle="modal" data-bs-target="#modalL5">View Credential</button>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-card p-4 h-100">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div class="cert-icon-box">
+                                <i class="bi bi-journal-check fs-2"></i>
+                            </div>
+                            <span class="badge rounded-pill bg-white text-info border border-info border-opacity-25 px-3 py-2">Foundation</span>
+                        </div>
+                        <h5 class="fw-bold mb-1">L4DC NCC Diploma</h5>
+                        <p class="text-muted small mb-3">NCC Education UK</p>
+                        <p class="text-secondary small">Level 4 Diploma in Computing covering core fundamentals of computer science.</p>
+                        <button class="btn btn-sm btn-outline-primary rounded-pill mt-auto" data-bs-toggle="modal" data-bs-target="#modalL4">View Credential</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalFE" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">FE Exam Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-patch-check-fill text-primary display-1"></i>
+                    </div>
+                    <h6>Fundamental Information Technology Engineer</h6>
+                    <p class="text-secondary small">This certificate validates proficiency in computer architecture, security, and algorithm development according to ITPEC standards.</p>
+                    <ul class="list-group list-group-flush text-start small mb-3">
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2"></i>Algorithm Logic</li>
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2"></i>Network Security</li>
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2"></i>Database Management</li>
+                    </ul>
+                </div>
+                <div class="modal-footer border-0">
+                    <a href="doc/Wai Phyoe Min FE Certificate.pdf" download="WaiPhyoeMin_FE_Certificate" class="btn btn-primary w-100 rounded-pill py-2">
+                        <i class="bi bi-download me-2"></i>Download PDF Copy
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalL5" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">Level 5 Diploma Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-mortarboard-fill text-success display-1"></i>
+                    </div>
+                    <h6 class="fw-bold">Level 5 Diploma in Computing</h6>
+                    <p class="text-secondary small">Equivalent to a Higher National Diploma (HND), this qualification focuses on advanced software engineering and database administration.</p>
+                    
+                    <div class="text-start bg-light p-3 rounded-4 mb-3">
+                        <p class="small fw-bold mb-2"><i class="bi bi-book me-2"></i>Core Modules:</p>
+                        <div class="row g-2">
+                            <div class="col-6 small"><i class="bi bi-check2 text-success me-1"></i> Software Engineering</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-success me-1"></i> Agile Development</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-success me-1"></i> Analysis & Design</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-success me-1"></i> Database Design</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <a href="doc/Wai Phyoe Min_L5DC.pdf" download="WaiPhyoeMin_L5_Diploma" class="btn btn-success w-100 rounded-pill py-2">
+                        <i class="bi bi-file-earmark-pdf me-2"></i>Save Full Transcript
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalL4" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-info">Level 4 Diploma Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-journal-check text-info display-1"></i>
+                    </div>
+                    <h6 class="fw-bold">Level 4 Diploma in Computing</h6>
+                    <p class="text-secondary small">This foundation year establishes essential skills in programming logic, computer networks, and the core methodologies of system design.</p>
+                    
+                    <div class="text-start bg-light p-3 rounded-4 mb-3">
+                        <p class="small fw-bold mb-2"><i class="bi bi-info-circle me-2"></i>Core Competencies:</p>
+                        <div class="row g-2">
+                            <div class="col-6 small"><i class="bi bi-check2 text-info me-1"></i> Computer Networks</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-info me-1"></i> Databases (SQL)</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-info me-1"></i> Algorithms & Logic</div>
+                            <div class="col-6 small"><i class="bi bi-check2 text-info me-1"></i> Web Development</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <a href="doc/Wai Phyoe Min_L4DC.pdf" download="WaiPhyoeMin_L4_Diploma" class="btn btn-info text-white w-100 rounded-pill py-2">
+                        <i class="bi bi-download me-2"></i>Download L4 Certificate
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="skills" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-4 py-2 mb-4">📈 expertise</span>
+                    <h2 class="display-5 fw-bold mb-4">technical stack &<br>modern tools</h2>
+                    <p class="text-secondary mb-5">Building robust full-stack applications with a focus on logic, scalability, and responsive design.</p>
+                    
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-code-slash me-2 text-primary"></i>HTML5</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-palette me-2 text-primary"></i>CSS3</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-bootstrap me-2 text-primary"></i>Bootstrap</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-braces me-2 text-primary"></i>JavaScript</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-terminal me-2 text-primary"></i>Python</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-database-fill-gear me-2 text-primary"></i>PHP / MySQL</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-gear-wide-connected me-2 text-primary"></i>Django</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-layers-half me-2 text-primary"></i>Laravel</div></div>
+                        <div class="col"><div class="p-2 border rounded-3 text-center small fw-bold shadow-sm"><i class="bi bi-phone me-2 text-primary"></i>Kotlin</div></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-semibold"><span>Frontend (JS/Bootstrap/CSS)</span> <span>90%</span></div>
+                        <div class="progress mt-2"><div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-semibold"><span>Backend (Django/Python)</span> <span>85%</span></div>
+                        <div class="progress mt-2"><div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-semibold"><span>Database (MySQL/SQLite)</span> <span>82%</span></div>
+                        <div class="progress mt-2"><div class="progress-bar" role="progressbar" style="width: 82%" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-semibold"><span>PHP / Laravel</span> <span>80%</span></div>
+                        <div class="progress mt-2"><div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-4 py-2 mb-3">🌐 multilingual</span>
+                <h2 class="section-heading display-5 fw-bold">languages</h2>
+                <p class="text-secondary-emphasis fs-5">communicating across cultures</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="language-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="flag-icon me-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="40" height="20">
+                                    <clipPath id="uk-clip">
+                                        <path d="M0,0 v30 h60 v-30 z"/>
+                                    </clipPath>
+                                    <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFF" stroke-width="6" clip-path="url(#uk-clip)"/>
+                                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4" clip-path="url(#uk-clip)"/>
+                                    <path d="M30,0 v30 M0,15 h60" stroke="#FFF" stroke-width="10" clip-path="url(#uk-clip)"/>
+                                    <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6" clip-path="url(#uk-clip)"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-1">English</h4>
+                                <p class="text-muted small mb-0">Professional Working Proficiency</p>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="small fw-semibold">CEFR Level</span>
+                                <span class="small fw-bold text-primary">B1 (Intermediate)</span>
+                            </div>
+                            <div class="progress language-progress">
+                                <div class="progress-bar" role="progressbar" style="width: 65%" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Reading</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Writing</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Speaking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="language-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="flag-icon me-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="40" height="20">
+                                    <rect width="60" height="30" fill="#fff"/>
+                                    <circle cx="30" cy="15" r="10" fill="#bc002d"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-1">Japanese</h4>
+                                <p class="text-muted small mb-0">Limited Working Proficiency</p>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="small fw-semibold">JLPT Level</span>
+                                <span class="small fw-bold text-success">N3 (Intermediate)</span>
+                            </div>
+                            <div class="progress language-progress">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 55%" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Conversational</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Daily Life</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Business</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="language-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="flag-icon me-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="40" height="20">
+                                    <!-- Background stripes -->
+                                    <rect width="60" height="10" y="0" fill="#FECB00"/> <!-- Yellow -->
+                                    <rect width="60" height="10" y="10" fill="#34B233"/> <!-- Green -->
+                                    <rect width="60" height="10" y="20" fill="#EA2839"/> <!-- Red -->
+                                    
+                                    <!-- White star perfectly centered to cover all three stripes -->
+                                    <path d="M30,5 L34,13 L43,13 L36,19 L39,28 L30,23 L21,28 L24,19 L17,13 L26,13 Z" 
+                                        fill="#FFFFFF" 
+                                        stroke="none"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-1">Burmese</h4>
+                                <p class="text-muted small mb-0">Native Proficiency</p>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="small fw-semibold">Native Speaker</span>
+                                <span class="small fw-bold text-info">C2 (Mastery)</span>
+                            </div>
+                            <div class="progress language-progress">
+                                <div class="progress-bar bg-info" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Reading</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Writing</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Speaking</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Professional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Language Details Modal Trigger (Optional) -->
+            <div class="text-center mt-5" data-aos="fade-up">
+                <p class="text-secondary small">
+                    <i class="bi bi-info-circle me-2"></i>
+                    Actively studying Japanese toward N2 certification • Available for multilingual work environments
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5" style="background-color: #0e0f1a; color: #fff; border-top: 1px solid rgba(255,255,255,0.05);">
+        <div class="container py-5">
+            <div class="row gy-5 align-items-center">
+                <div class="col-md-7" data-aos="fade-right">
+                    <h2 class="display-4 fw-bold mb-4" style="letter-spacing: -1px;">collide & create</h2>
+                    <p class="opacity-75 fs-5 mb-4 mb-md-5">Have a project in mind? reach out below.</p>
+                    <a href="mailto:waiphyoeminmdc2592002@gmail.com" class="btn btn-light rounded-pill px-5 py-3 fw-bold shadow-lg hover-up">
+                        <i class="bi bi-envelope-at me-2"></i>Get in Touch
+                    </a>
+                </div>
+                
+                <div class="col-md-5" data-aos="fade-left">
+                    <div class="bg-white bg-opacity-5 rounded-5 p-4 p-lg-5 border border-white border-opacity-10 shadow-sm" style="backdrop-filter: blur(10px);">
+                        <div class="mb-4">
+                            <h6 class="text-uppercase small fw-bold mb-3" style="color: #a78bfa; letter-spacing: 2px;">Availability</h6>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-geo-alt-fill me-3 fs-5 text-primary"></i>
+                                <span class="fs-5 fw-medium text-black">Open to Relocation (Japan)</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <div class="pulse-green me-3"></div>
+                                <span class="fs-6 opacity-75 text-black">Ready for new roles in 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5 opacity-10">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <span class="opacity-50 small">© 2026 Wai Phyoe Min · Built with passion</span>
+                <div class="d-flex gap-4">
+                    <a href="https://github.com/Wai-Phyoe-Min" target="_blank" class="text-white opacity-50 text-decoration-none small hover-opacity-100">GitHub</a>
+                    <a href="" target="_blank" class="text-white opacity-50 text-decoration-none small hover-opacity-100">LinkedIn</a>
+                </div>
+                <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="btn btn-outline-light rounded-circle p-2 border-opacity-25" style="width: 45px; height: 45px;">
+                    <i class="bi bi-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: false, mirror: true, offset: 40 });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Typewriter Effect
+        const words = ['soul', 'passion', 'purpose', 'precision', 'heart'];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typewriterElement = document.getElementById('typewriter-word');
+        
+        function typeEffect() {
+            const currentWord = words[wordIndex];
+            
+            if (isDeleting) {
+                // Deleting text
+                typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                // Typing text
+                typewriterElement.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            // If word is complete, start deleting after a pause
+            if (!isDeleting && charIndex === currentWord.length) {
+                isDeleting = true;
+                setTimeout(typeEffect, 2000); // Pause at full word
+                return;
+            }
+            
+            // If deletion is complete, move to next word
+            if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                setTimeout(typeEffect, 500);
+                return;
+            }
+            
+            // Speed control
+            const typingSpeed = isDeleting ? 50 : 100;
+            setTimeout(typeEffect, typingSpeed);
+        }
+        
+        // Start the typewriter effect when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typewriterElement) {
+                setTimeout(typeEffect, 1000); // Start after 1 second delay
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('mainNavbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+
+        // Active link highlighting
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link-modern');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
